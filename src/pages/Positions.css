@@ -1,0 +1,78 @@
+.positions-timeline {
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.position-card {
+  padding: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+.position-header {
+  display: flex;
+  gap: 2rem;
+  margin-bottom: 1.5rem;
+}
+
+.position-icon {
+  font-size: 3rem;
+  min-width: 60px;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 12px;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+}
+
+.position-title-section {
+  flex: 1;
+}
+
+.position-title {
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 0.5rem;
+}
+
+.position-organization {
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  margin-bottom: 0.8rem;
+  font-weight: 500;
+}
+
+.position-duration {
+  display: inline-block;
+  padding: 0.4rem 1rem;
+  background: rgba(251, 191, 36, 0.2);
+  border: 1px solid rgba(251, 191, 36, 0.4);
+  border-radius: 20px;
+  font-size: 0.9rem;
+  color: #fde68a;
+  font-weight: 500;
+}
+
+.position-description {
+  color: var(--text-secondary);
+  line-height: 1.8;
+  font-size: 1rem;
+}
+
+@media (max-width: 768px) {
+  .position-card {
+    padding: 2rem;
+  }
+  
+  .position-header {
+    flex-direction: column;
+    gap: 1.5rem;
+  }
+  
+  .position-title {
+    font-size: 1.3rem;
+  }
+}
+
